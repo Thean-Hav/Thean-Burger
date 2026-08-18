@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ធាន-បឺហ្គឺ | ម៉ឺនុយ</title>
+
+    <link rel="icon" href="Icon Index/Food.jpg">
+    <link rel="stylesheet" href="Index.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Battambang:wght@300;400;700&family=Koulen&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+    <div class="logo-group">
+        <img src="/Index/Icon Index/logo.avif" alt="ធាន-បឺហ្គឺ" class="logo">
+        <h1>ធាន-បឺហ្គឺ</h1>
+    </div>
+
+    <div class="nav-group">
+        <nav>
+            <a href="indexkh.html">ទំព័រដើម</a>
+            <a href="menukh.html">ម៉ឺនុយ</a>
+            <a href="contactkh.html">ទំនាក់ទំនង</a>
+            <a href="menukh.html">
+                <img src="/Index/Icon Index/Cam Flag.jpg" alt="ខ្មែរ" class="flag">
+            </a>
+            <a href="Menu.html">
+                <img src="/Index/Icon Index/Eng flag.webp" alt="English" class="flag">
+            </a>
+        </nav>
+    </div>
+</header>
+
+<!-- CATEGORY FILTER (moved outside) -->
+<div class="category-filter">
+    <button class="category-btn active" data-category="all">ទាំងអស់</button>
+    <button class="category-btn" data-category="burger">បឺហ្គឺ</button>
+    <button class="category-btn" data-category="pizza">ផីហ្សា</button>
+    <button class="category-btn" data-category="chicken">មាន់បំពង</button>
+    <button class="category-btn" data-category="spaghetti">ស្ពាហ្គេទ៊ី</button>
+    <button class="category-btn" data-category="drink">ភេសជ្ជៈ</button>
+</div>
+    
+        
+
+    <div class="search-box">
+        <input type="text" id="searchInput" placeholder="ស្វែងរកអាហាររបស់អ្នក...">
+        <button class="btn" id="searchBtn">ស្វែងរក</button>
+    </div>
+
+    <div class="menu" id="menuGrid">
+
+        <div class="food-card" data-category="burger">
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500" alt="បឺហ្គឺសាច់គោ">
+            <h3>បឺហ្គឺ</h3>
+            <p>បឺហ្គឺសាច់គោ</p>
+            <p class="price">$3.99</p>
+            <button>បញ្ជាទិញឥឡូវ</button>
+        </div>
+
+        <div class="food-card" data-category="burger">
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500" alt="បឺហ្គឺមាន់ BBQ">
+            <h3>បឺហ្គឺ</h3>
+            <p>បឺហ្គឺមាន់ BBQ</p>
+            <p class="price">$3.49</p>
+            <button>បញ្ជាទិញឥឡូវ</button>
+        </div>
+
+        <div class="food-card" data-category="burger">
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500" alt="ឈីសបឺហ្គឺ">
+            <h3>បឺហ្គឺ</h3>
+            <p>ឈីសបឺហ្គឺ</p>
+            <p class="price">$2.99</p>
+            <button>បញ្ជាទិញឥឡូវ</button>
+        </div>
+
+        <div class="food-card" data-category="burger">
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500" alt="ហាំប័រ">
+            <h3>បឺហ្គឺ</h3>
+            <p>ហាំប័រ</p>
+            <p class="price">$3.49</p>
+            <button>បញ្ជាទិញឥឡូវ</button>
+        </div>
+        
+        <div class="food-card" data-category="burger">
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500" alt="បឺហ្គឺសាច់គោ">
+            <h3>បឺហ្គឺ</h3>
+            <p>បឺហ្គឺសាច់គោ</p>
+            <p class="price">$3.99</p>
+            <button>បញ្ជាទិញឥឡូវ</button>
+        </div>
+
+        <div class="food-card" data-category="burger">
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500" alt="បឺហ្គឺមាន់ BBQ">
+            <h3>បឺហ្គឺ</h3>
+            <p>បឺហ្គឺមាន់ BBQ</p>
+            <p class="price">$3.49</p>
+            <button>បញ្ជាទិញឥឡូវ</button>
+        </div>
+
+        <div class="food-card" data-category="burger">
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500" alt="ឈីសបឺហ្គឺ">
+            <h3>បឺហ្គឺ</h3>
+            <p>ឈីសបឺហ្គឺ</p>
+            <p class="price">$2.99</p>
+            <button>បញ្ជាទិញឥឡូវ</button>
+        </div>
+
+        <div class="food-card" data-category="burger">
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500" alt="ហាំប័រ">
+            <h3>បឺហ្គឺ</h3>
+            <p>ហាំប័រ</p>
+            <p class="price">$3.49</p>
+            <button>បញ្ជាទិញឥឡូវ</button>
+        </div>
+
+        <div class="food-card" data-category="burger">
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500" alt="បឺហ្គឺសាច់គោ">
+            <h3>បឺហ្គឺ</h3>
+            <p>បឺហ្គឺសាច់គោ</p>
+            <p class="price">$3.99</p>
+            <button>បញ្ជាទិញឥឡូវ</button>
+        </div>
+
+        <div class="food-card" data-category="burger">
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500" alt="បឺហ្គឺមាន់ BBQ">
+            <h3>បឺហ្គឺ</h3>
+            <p>បឺហ្គឺមាន់ BBQ</p>
+            <p class="price">$3.49</p>
+            <button>បញ្ជាទិញឥឡូវ</button>
+        </div>
+
+        <div class="food-card" data-category="burger">
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500" alt="ឈីសបឺហ្គឺ">
+            <h3>បឺហ្គឺ</h3>
+            <p>ឈីសបឺហ្គឺ</p>
+            <p class="price">$2.99</p>
+            <button>បញ្ជាទិញឥឡូវ</button>
+        </div>
+
+        <div class="food-card" data-category="burger">
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500" alt="ហាំប័រ">
+            <h3>បឺហ្គឺ</h3>
+            <p>ហាំប័រ</p>
+            <p class="price">$3.49</p>
+            <button>បញ្ជាទិញឥឡូវ</button>
+        </div>
+
+        <div class="food-card" data-category="pizza">
+            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=500" alt="ផីហ្សាមាន់ BBQ">
+            <h3>ផីហ្សា</h3>
+            <p>ផីហ្សាមាន់ BBQ</p>
+            <p class="price">$6.99</p>
+            <button>បញ្ជាទិញឥឡូវ</button>
+        </div>
+
+        <div class="food-card" data-category="pizza">
+            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=500" alt="ផីហ្សាបន្លែ">
+            <h3>ផីហ្សា</h3>
+            <p>ផីហ្សាបន្លែ</p>
+            <p class="price">$5.49</p>
+            <button>បញ្ជាទិញឥឡូវ</button>
+        </div>
+
+        <div class="food-card" data-category="pizza">
+            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=500" alt="ផីហ្សាហាវ៉ៃ">
+            <h3>ផីហ្សា</h3>
+            <p>ផីហ្សាហាវ៉ៃ</p>
+            <p class="price">$5.99</p>
+            <button>បញ្ជាទិញឥឡូវ</button>
+        </div>
+
+        <div class="food-card" data-category="pizza">
+            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=500" alt="ផីហ្សាមាន់ Buffalo">
+            <h3>ផីហ្សា</h3>
+            <p>ផីហ្សាមាន់ Buffalo</p>
+            <p class="price">$5.99</p>
+            <button>បញ្ជាទិញឥឡូវ</button>
+        </div>
+        
+        <div class="food-card" data-category="pizza">
+            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=500" alt="ផីហ្សាមាន់ BBQ">
+            <h3>ផីហ្សា</h3>
+            <p>ផីហ្សាមាន់ BBQ</p>
+            <p class="price">$6.99</p>
+            <button>បញ្ជាទិញឥឡូវ</button>
+        </div>
+
+        <div class="food-card" data-category="pizza">
+            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=500" alt="ផីហ្សាបន្លែ">
+            <h3>ផីហ្សា</h3>
+            <p>ផីហ្សាបន្លែ</p>
+            <p class="price">$5.49</p>
+            <button>បញ្ជាទិញឥឡូវ</button>
+        </div>
+
+        <div class="food-card" data-category="pizza">
+            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=500" alt="ផីហ្សាហាវ៉ៃ">
+            <h3>ផីហ្សា</h3>
+            <p>ផីហ្សាហាវ៉ៃ</p>
+            <p class="price">$5.99</p>
+            <button>បញ្ជាទិញឥឡូវ</button>
+        </div>
+
+        <div class="food-card" data-category="pizza">
+            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=500" alt="ផីហ្សាមាន់ Buffalo">
+            <h3>ផីហ្សា</h3>
+            <p>ផីហ្សាមាន់ Buffalo</p>
+            <p class="price">$5.99</p>
+            <button>បញ្ជាទិញឥឡូវ</button>
+        </div>
+
+        <div class="food-card" data-category="pizza">
+            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=500" alt="ផីហ្សាមាន់ BBQ">
+            <h3>ផីហ្សា</h3>
+            <p>ផីហ្សាមាន់ BBQ</p>
+            <p class="price">$6.99</p>
+            <button>បញ្ជាទិញឥឡូវ</button>
+        </div>
+
+        <div class="food-card" data-category="pizza">
+            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=500" alt="ផីហ្សាបន្លែ">
+            <h3>ផីហ្សា</h3>
+            <p>ផីហ្សាបន្លែ</p>
+            <p class="price">$5.49</p>
+            <button>បញ្ជាទិញឥឡូវ</button>
+        </div>
+
+        <div class="food-card" data-category="pizza">
+            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=500" alt="ផីហ្សាហាវ៉ៃ">
+            <h3>ផីហ្សា</h3>
+            <p>ផីហ្សាហាវ៉ៃ</p>
+            <p class="price">$5.99</p>
+            <button>បញ្ជាទិញឥឡូវ</button>
+        </div>
+
+        <div class="food-card" data-category="pizza">
+            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=500" alt="ផីហ្សាមាន់ Buffalo">
+            <h3>ផីហ្សា</h3>
+            <p>ផីហ្សាមាន់ Buffalo</p>
+            <p class="price">$5.99</p>
+            <button>បញ្ជាទិញឥឡូវ</button>
+        </div>
+
+        <div class="food-card" data-category="chicken">
+            <img src="https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?w=500" alt="មាន់បំពងហឹរ">
+            <h3>មាន់បំពង</h3>
+            <p>ហឹរ</p>
+            <p class="price">$2.99</p>
+            <button>បញ្ជាទិញឥឡូវ</button>
+        </div>
+
+        <div class="food-card" data-category="chicken">
+            <img src="https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?w=500" alt="មាន់បំពងផ្អែម-ហឹរ">
+            <h3>មាន់បំពង</h3>
+            <p>ផ្អែម-ហឹរ</p>
+            <p class="price">$2.99</p>
+            <button>បញ្ជាទិញឥឡូវ</button>
+        </div>
+
+        <div class="food-card" data-category="chicken">
+            <img src="https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?w=500" alt="មាន់បំពងដើម">
+            <h3>មាន់បំពង</h3>
+            <p>ដើម</p>
+            <p class="price">$2.49</p>
+            <button>បញ្ជាទិញឥឡូវ</button>
+        </div>
+
+        <div class="food-card" data-category="chicken">
+            <img src="https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?w=500" alt="មាន់បំពងកូរ៉េ">
+            <h3>មាន់បំពង</h3>
+            <p>កូរ៉េ-ហឹរ</p>
+            <p class="price">$4.99</p>
+            <button>បញ្ជាទិញឥឡូវ</button>
+        </div>
+        
+        <div class="food-card" data-category="chicken">
+            <img src="https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?w=500" alt="មាន់បំពងហឹរ">
+            <h3>មាន់បំពង</h3>
+            <p>ហឹរ</p>
+            <p class="price">$2.99</p>
+            <button>បញ្ជាទិញឥឡូវ</button>
+        </div>
+
+        <div class="food-card" data-category="chicken">
+            <img src="https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?w=500" alt="មាន់បំពងផ្អែម-ហឹរ">
+            <h3>មាន់បំពង</h3>
+            <p>ផ្អែម-ហឹរ</p>
+            <p class="price">$2.99</p>
+            <button>បញ្ជាទិញឥឡូវ</button>
+        </div>
+
+        <div class="food-card" data-category="chicken">
+            <img src="https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?w=500" alt="មាន់បំពងដើម">
+            <h3>មាន់បំពង</h3>
+            <p>ដើម</p>
+            <p class="price">$2.49</p>
+            <button>បញ្ជាទិញឥឡូវ</button>
+        </div>
+
+        <div class="food-card" data-category="chicken">
+            <img src="https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?w=500" alt="មាន់បំពងកូរ៉េ">
+            <h3>មាន់បំពង</h3>
+            <p>កូរ៉េ-ហឹរ</p>
+            <p class="price">$4.99</p>
+            <button>បញ្ជាទិញឥឡូវ</button>
+        </div>
+
+        <div class="food-card" data-category="chicken">
+            <img src="https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?w=500" alt="មាន់បំពងហឹរ">
+            <h3>មាន់បំពង</h3>
+            <p>ហឹរ</p>
+            <p class="price">$2.99</p>
+            <button>បញ្ជាទិញឥឡូវ</button>
+        </div>
+
+        <div class="food-card" data-category="chicken">
+            <img src="https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?w=500" alt="មាន់បំពងផ្អែម-ហឹរ">
+            <h3>មាន់បំពង</h3>
+            <p>ផ្អែម-ហឹរ</p>
+            <p class="price">$2.99</p>
+            <button>បញ្ជាទិញឥឡូវ</button>
+        </div>
+
+        <div class="food-card" data-category="chicken">
+            <img src="https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?w=500" alt="មាន់បំពងដើម">
+            <h3>មាន់បំពង</h3>
+            <p>ដើម</p>
+            <p class="price">$2.49</p>
+            <button>បញ្ជាទិញឥឡូវ</button>
+        </div>
+
+        <div class="food-card" data-category="chicken">
+            <img src="https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?w=500" alt="មាន់បំពងកូរ៉េ">
+            <h3>មាន់បំពង</h3>
+            <p>កូរ៉េ-ហឹរ</p>
+            <p class="price">$4.99</p>
+            <button>បញ្ជាទិញឥឡូវ</button>
+        </div>
+
+        <div class="food-card" data-category="spaghetti">
+            <img src="/Index/Icon Index/Produst/Spaghetti.jpg"<img src="/Index/Icon Index/Produst/Spaghetti.jpg"<img src="/Index/Icon Index/Produst/Spaghetti.jpg" alt="ស្ពាហ្គេទ៊ីប៉េងប៉ោះ">
+            <h3>ស្ពាហ្គេទ៊ី</h3>
+            <p>ប៉េងប៉ោះ</p>
+            <p class="price">$5.49</p>
+            <button>បញ្ជាទិញឥឡូវ</button>
+        </div>
+
+        <div class="food-card" data-category="spaghetti">
+            <img src="/Index/Icon Index/Produst/Spaghetti.jpg"<img src="/Index/Icon Index/Produst/Spaghetti.jpg"<img src="/Index/Icon Index/Produst/Spaghetti.jpg" alt="ស្ពាហ្គេទ៊ីឈីស">
+            <h3>ស្ពាហ្គេទ៊ី</h3>
+            <p>ឈីស</p>
+            <p class="price">$4.99</p>
+            <button>បញ្ជាទិញឥឡូវ</button>
+        </div>
+
+        <div class="food-card" data-category="spaghetti">
+            <img src="/Index/Icon Index/Produst/Spaghetti.jpg"<img src="/Index/Icon Index/Produst/Spaghetti.jpg"<img src="/Index/Icon Index/Produst/Spaghetti.jpg" alt="ស្ពាហ្គេទ៊ីសាច់គោ">
+            <h3>ស្ពាហ្គេទ៊ី</h3>
+            <p>សាច់គោ</p>
+            <p class="price">$5.99</p>
+            <button>បញ្ជាទិញឥឡូវ</button>
+        </div>
+
+        <div class="food-card" data-category="spaghetti">
+            <img src="/Index/Icon Index/Produst/Spaghetti.jpg"<img src="/Index/Icon Index/Produst/Spaghetti.jpg"<img src="/Index/Icon Index/Produst/Spaghetti.jpg" alt="ស្ពាហ្គេទ៊ីដើម">
+            <h3>ស្ពាហ្គេទ៊ី</h3>
+            <p>ដើម</p>
+            <p class="price">$0.99</p>
+            <button>បញ្ជាទិញឥឡូវ</button>
+        </div>
+        
+        <div class="food-card" data-category="spaghetti">
+           <img src="/Index/Icon Index/Produst/Spaghetti.jpg"<img src="/Index/Icon Index/Produst/Spaghetti.jpg" alt="ស្ពាហ្គេទ៊ីប៉េងប៉ោះ">
+            <h3>ស្ពាហ្គេទ៊ី</h3>
+            <p>ប៉េងប៉ោះ</p>
+            <p class="price">$5.49</p>
+            <button>បញ្ជាទិញឥឡូវ</button>
+        </div>
+
+        <div class="food-card" data-category="spaghetti">
+            <img src="/Index/Icon Index/Produst/Spaghetti.jpg"<img src="/Index/Icon Index/Produst/Spaghetti.jpg" alt="ស្ពាហ្គេទ៊ីឈីស">
+            <h3>ស្ពាហ្គេទ៊ី</h3>
+            <p>ឈីស</p>
+            <p class="price">$4.99</p>
+            <button>បញ្ជាទិញឥឡូវ</button>
+        </div>
+
+        <div class="food-card" data-category="spaghetti">
+           <img src="/Index/Icon Index/Produst/Spaghetti.jpg"<img src="/Index/Icon Index/Produst/Spaghetti.jpg" alt="ស្ពាហ្គេទ៊ីសាច់គោ">
+            <h3>ស្ពាហ្គេទ៊ី</h3>
+            <p>សាច់គោ</p>
+            <p class="price">$5.99</p>
+            <button>បញ្ជាទិញឥឡូវ</button>
+        </div>
+
+        <div class="food-card" data-category="spaghetti">
+            <img src="/Index/Icon Index/Produst/Spaghetti.jpg"<img src="/Index/Icon Index/Produst/Spaghetti.jpg" alt="ស្ពាហ្គេទ៊ីដើម">
+            <h3>ស្ពាហ្គេទ៊ី</h3>
+            <p>ដើម</p>
+            <p class="price">$0.99</p>
+            <button>បញ្ជាទិញឥឡូវ</button>
+        </div>
+
+        <div class="food-card" data-category="spaghetti">
+            <img src="/Index/Icon Index/Produst/Spaghetti.jpg" alt="ស្ពាហ្គេទ៊ីប៉េងប៉ោះ">
+            <h3>ស្ពាហ្គេទ៊ី</h3>
+            <p>ប៉េងប៉ោះ</p>
+            <p class="price">$5.49</p>
+            <button>បញ្ជាទិញឥឡូវ</button>
+        </div>
+
+        <div class="food-card" data-category="spaghetti">
+            <img src="/Index/Icon Index/Produst/Spaghetti.jpg" alt="ស្ពាហ្គេទ៊ីឈីស">
+            <h3>ស្ពាហ្គេទ៊ី</h3>
+            <p>ឈីស</p>
+            <p class="price">$4.99</p>
+            <button>បញ្ជាទិញឥឡូវ</button>
+        </div>
+
+        <div class="food-card" data-category="spaghetti">
+            <img src="/Index/Icon Index/Produst/Spaghetti.jpg" alt="ស្ពាហ្គេទ៊ីសាច់គោ">
+            <h3>ស្ពាហ្គេទ៊ី</h3>
+            <p>សាច់គោ</p>
+            <p class="price">$5.99</p>
+            <button>បញ្ជាទិញឥឡូវ</button>
+        </div>
+
+        <div class="food-card" data-category="spaghetti">
+            <img src="/Index/Icon Index/Produst/Spaghetti.jpg" alt="ស្ពាហ្គេទ៊ីដើម">
+            <h3>ស្ពាហ្គេទ៊ី</h3>
+            <p>ដើម</p>
+            <p class="price">$0.99</p>
+            <button>បញ្ជាទិញឥឡូវ</button>
+        </div>
+
+        <div class="food-card" data-category="drink">
+            <img src="/Index/Icon Index/ProPS/Fanta PS.jpg" alt="ហ្វេនតា">
+            <h3>ហ្វេនតា</h3>
+            <p>ភេសជ្ជៈ</p>
+            <p class="price">$0.99</p>
+            <button>បញ្ជាទិញឥឡូវ</button>
+        </div>
+
+        <div class="food-card" data-category="drink">
+            <img src="/Index/Icon Index/ProPS/Srite PS.jpg" alt="ស្ព្រាយ">
+            <h3>ស្ព្រាយ</h3>
+            <p>ភេសជ្ជៈ</p>
+            <p class="price">$2.99</p>
+            <button>បញ្ជាទិញឥឡូវ</button>
+        </div>
+
+        <div class="food-card" data-category="drink">
+            <img src="/Index/Icon Index/ProPS/Coca PS.jpg" alt="កូកា-កូឡា">
+            <h3>កូកា-កូឡា</h3>
+            <p>ភេសជ្ជៈ</p>
+            <p class="price">$0.99</p>
+            <button>បញ្ជាទិញឥឡូវ</button>
+        </div>
+
+        <div class="food-card" data-category="drink">
+            <img src="/Index/Icon Index/ProPS/WD PS.jpg" alt="ទឹកសុទ្ធ កម្ពុជា">
+            <h3>ទឹកសុទ្ធ កម្ពុជា</h3>
+            <p>ភេសជ្ជៈ</p>
+            <p class="price">$0.49</p>
+            <button>បញ្ជាទិញឥឡូវ</button>
+        </div>
+
+        <div class="food-card" data-category="drink">
+            <img src="/Index/Icon Index/ProPS/Fanta PS.jpg" alt="ហ្វេនតា">
+            <h3>ហ្វេនតា</h3>
+            <p>ភេសជ្ជៈ</p>
+            <p class="price">$0.99</p>
+            <button>បញ្ជាទិញឥឡូវ</button>
+        </div>
+
+        <div class="food-card" data-category="drink">
+            <img src="/Index/Icon Index/ProPS/Srite PS.jpg" alt="ស្ព្រាយ">
+            <h3>ស្ព្រាយ</h3>
+            <p>ភេសជ្ជៈ</p>
+            <p class="price">$2.99</p>
+            <button>បញ្ជាទិញឥឡូវ</button>
+        </div>
+
+        <div class="food-card" data-category="drink">
+            <img src="/Index/Icon Index/ProPS/Coca PS.jpg" alt="កូកា-កូឡា">
+            <h3>កូកា-កូឡា</h3>
+            <p>ភេសជ្ជៈ</p>
+            <p class="price">$0.99</p>
+            <button>បញ្ជាទិញឥឡូវ</button>
+        </div>
+
+        <div class="food-card" data-category="drink">
+            <img src="/Index/Icon Index/ProPS/WD PS.jpg" alt="ទឹកសុទ្ធ កម្ពុជា">
+            <h3>ទឹកសុទ្ធ កម្ពុជា</h3>
+            <p>ភេសជ្ជៈ</p>
+            <p class="price">$0.49</p>
+            <button>បញ្ជាទិញឥឡូវ</button>
+        </div>
+
+        <div class="food-card" data-category="drink">
+            <img src="/Index/Icon Index/ProPS/Fanta PS.jpg" alt="ហ្វេនតា">
+            <h3>ហ្វេនតា</h3>
+            <p>ភេសជ្ជៈ</p>
+            <p class="price">$0.99</p>
+            <button>បញ្ជាទិញឥឡូវ</button>
+        </div>
+
+        <div class="food-card" data-category="drink">
+            <img src="/Index/Icon Index/ProPS/Srite PS.jpg" alt="ស្ព្រាយ">
+            <h3>ស្ព្រាយ</h3>
+            <p>ភេសជ្ជៈ</p>
+            <p class="price">$2.99</p>
+            <button>បញ្ជាទិញឥឡូវ</button>
+        </div>
+
+        <div class="food-card" data-category="drink">
+            <img src="/Index/Icon Index/ProPS/Coca PS.jpg" alt="កូកា-កូឡា">
+            <h3>កូកា-កូឡា</h3>
+            <p>ភេសជ្ជៈ</p>
+            <p class="price">$0.99</p>
+            <button>បញ្ជាទិញឥឡូវ</button>
+        </div>
+
+        <div class="food-card" data-category="drink">
+            <img src="/Index/Icon Index/ProPS/WD PS.jpg" alt="ទឹកសុទ្ធ កម្ពុជា">
+            <h3>ទឹកសុទ្ធ កម្ពុជា</h3>
+            <p>ភេសជ្ជៈ</p>
+            <p class="price">$0.49</p>
+            <button>បញ្ជាទិញឥឡូវ</button>
+        </div>
+
+
+
+    </div>
+
+    <footer class="footer">
+        <div class="footer-left">
+            <img src="/Icon/setec Logo.png" alt="SETEC Logo">
+        </div>
+
+        <div class="footer-right">
+            <h3>ធាន-បឺហ្គឺ</h3>
+            <a href="https://maps.app.goo.gl/sLrn3kgbEoG9rVGY9" target="_blank" rel="noopener">
+                No. 86A, Street 110, Russian Federation Boulevard,<br>
+                Sangkat Teuk Laak I, Khan Toul Kork,<br>
+                Phnom Penh, Cambodia
+            </a>
+            <p>
+                <a href="tel:+85511381332">📞 +855 11 381 332</a>
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        // Category Filter
+        const categoryBtns = document.querySelectorAll('.category-btn');
+        const foodCards = document.querySelectorAll('.food-card');
+
+        categoryBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                categoryBtns.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+
+                const category = btn.dataset.category;
+
+                foodCards.forEach(card => {
+                    if (category === 'all' || card.dataset.category === category) {
+                        card.style.display = 'block';
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+            });
+        });
+
+        // Search Filter
+        const searchInput = document.getElementById('searchInput');
+        const searchBtn = document.getElementById('searchBtn');
+
+        function filterSearch() {
+            const searchTerm = searchInput.value.toLowerCase().trim();
+
+            foodCards.forEach(card => {
+                const title = card.querySelector('h3').textContent.toLowerCase();
+                const desc = card.querySelector('p').textContent.toLowerCase();
+
+                if (title.includes(searchTerm) || desc.includes(searchTerm)) {
+                    card.style.display = 'block';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+
+            // Reset category buttons
+            categoryBtns.forEach(b => b.classList.remove('active'));
+            document.querySelector('[data-category="all"]').classList.add('active');
+        }
+
+        searchBtn.addEventListener('click', filterSearch);
+        searchInput.addEventListener('keyup', (e) => {
+            if (e.key === 'Enter') filterSearch();
+        });
+    </script>
+    
+
+</body>
+</html>

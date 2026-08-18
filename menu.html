@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thean-Burger | Menu</title>
+    
+    <link rel="icon" href="Icon Index/Food.jpg">
+    <link rel="stylesheet" href="Index.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Battambang:wght@300;400;700&family=Koulen&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <div class="logo-group">
+            <img src="/Index/Icon Index/logo.avif" alt="Thean-Burger Logo" class="logo">
+            <h1>Thean-Burger</h1>
+        </div>
+
+        <div class="nav-group">
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="menu.html">Menu</a>
+                <a href="contact.html">Contact</a>
+                <a href="menukh.html">
+                    <img src="/Index/Icon Index/Cam Flag.jpg" alt="ខ្មែរ" class="flag">
+            </a>
+            <a href="Menu.html">
+                <img src="/Index/Icon Index/Eng flag.webp" alt="English" class="flag">
+            </a>
+            </nav>
+        </div>
+    </header>
+
+    <div class="category-filter">
+        <button class="category-btn active" data-category="all">All</button>
+        <button class="category-btn" data-category="burger">Burger</button>
+        <button class="category-btn" data-category="pizza">Pizza</button>
+        <button class="category-btn" data-category="chicken">Chicken Fried</button>
+        <button class="category-btn" data-category="spaghetti">Spaghetti</button>
+        <button class="category-btn" data-category="drink">Drink</button>
+    </div>
+
+    <div class="search-box">
+        <input type="text" id="searchInput" placeholder="Search your food...">
+        <button class="btn" id="searchBtn">Search</button>
+    </div>
+
+    <div class="menu" id="menuGrid">
+
+        <div class="food-card" data-category="burger">
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500" alt="Beef Burger">
+            <h3>Burger</h3>
+            <p>Burger Beef</p>
+            <p class="price">$3.99</p>
+            <button>Order Now</button>
+        </div>
+
+        <div class="food-card" data-category="burger">
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500" alt="Chicken Burger">
+            <h3>Burger</h3>
+            <p>Chicken Burger BBQ</p>
+            <p class="price">$3.49</p>
+            <button>Order Now</button>
+        </div>
+
+        <div class="food-card" data-category="burger">
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500" alt="Cheese Burger">
+            <h3>Burger</h3>
+            <p>Cheese Burger</p>
+            <p class="price">$2.99</p>
+            <button>Order Now</button>
+        </div>
+
+        <div class="food-card" data-category="burger">
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500" alt="Hamburger">
+            <h3>Burger</h3>
+            <p>Hamburger</p>
+            <p class="price">$3.49</p>
+            <button>Order Now</button>
+        </div>
+        
+        <div class="food-card" data-category="burger">
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500" alt="Beef Burger">
+            <h3>Burger</h3>
+            <p>Burger Beef</p>
+            <p class="price">$3.99</p>
+            <button>Order Now</button>
+        </div>
+
+        <div class="food-card" data-category="burger">
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500" alt="Chicken Burger">
+            <h3>Burger</h3>
+            <p>Chicken Burger BBQ</p>
+            <p class="price">$3.49</p>
+            <button>Order Now</button>
+        </div>
+
+        <div class="food-card" data-category="burger">
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500" alt="Cheese Burger">
+            <h3>Burger</h3>
+            <p>Cheese Burger</p>
+            <p class="price">$2.99</p>
+            <button>Order Now</button>
+        </div>
+
+        <div class="food-card" data-category="burger">
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500" alt="Hamburger">
+            <h3>Burger</h3>
+            <p>Hamburger</p>
+            <p class="price">$3.49</p>
+            <button>Order Now</button>
+        </div>
+        
+        <div class="food-card" data-category="burger">
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500" alt="Beef Burger">
+            <h3>Burger</h3>
+            <p>Burger Beef</p>
+            <p class="price">$3.99</p>
+            <button>Order Now</button>
+        </div>
+
+        <div class="food-card" data-category="burger">
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500" alt="Chicken Burger">
+            <h3>Burger</h3>
+            <p>Chicken Burger BBQ</p>
+            <p class="price">$3.49</p>
+            <button>Order Now</button>
+        </div>
+
+        <div class="food-card" data-category="burger">
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500" alt="Cheese Burger">
+            <h3>Burger</h3>
+            <p>Cheese Burger</p>
+            <p class="price">$2.99</p>
+            <button>Order Now</button>
+        </div>
+
+        <div class="food-card" data-category="burger">
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500" alt="Hamburger">
+            <h3>Burger</h3>
+            <p>Hamburger</p>
+            <p class="price">$3.49</p>
+            <button>Order Now</button>
+        </div>
+
+        <!-- PIZZAS -->
+        <div class="food-card" data-category="pizza">
+            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=500" alt="BBQ Chicken Pizza">
+            <h3>Pizza</h3>
+            <p>BBQ Chicken Pizza</p>
+            <p class="price">$6.99</p>
+            <button>Order Now</button>
+        </div>
+
+        <div class="food-card" data-category="pizza">
+            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=500" alt="Vegetarian Pizza">
+            <h3>Pizza</h3>
+            <p>Vegetarian Pizza</p>
+            <p class="price">$5.49</p>
+            <button>Order Now</button>
+        </div>
+
+        <div class="food-card" data-category="pizza">
+            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=500" alt="Hawaiian Pizza">
+            <h3>Pizza</h3>
+            <p>Hawaiian Pizza</p>
+            <p class="price">$5.99</p>
+            <button>Order Now</button>
+        </div>
+
+        <div class="food-card" data-category="pizza">
+            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=500" alt="Buffalo Chicken Pizza">
+            <h3>Pizza</h3>
+            <p>Buffalo Chicken Pizza</p>
+            <p class="price">$5.99</p>
+            <button>Order Now</button>
+        </div>
+
+                <div class="food-card" data-category="pizza">
+            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=500" alt="BBQ Chicken Pizza">
+            <h3>Pizza</h3>
+            <p>BBQ Chicken Pizza</p>
+            <p class="price">$6.99</p>
+            <button>Order Now</button>
+        </div>
+
+        <div class="food-card" data-category="pizza">
+            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=500" alt="Vegetarian Pizza">
+            <h3>Pizza</h3>
+            <p>Vegetarian Pizza</p>
+            <p class="price">$5.49</p>
+            <button>Order Now</button>
+        </div>
+
+        <div class="food-card" data-category="pizza">
+            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=500" alt="Hawaiian Pizza">
+            <h3>Pizza</h3>
+            <p>Hawaiian Pizza</p>
+            <p class="price">$5.99</p>
+            <button>Order Now</button>
+        </div>
+
+        <div class="food-card" data-category="pizza">
+            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=500" alt="Buffalo Chicken Pizza">
+            <h3>Pizza</h3>
+            <p>Buffalo Chicken Pizza</p>
+            <p class="price">$5.99</p>
+            <button>Order Now</button>
+        </div>
+
+                <div class="food-card" data-category="pizza">
+            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=500" alt="BBQ Chicken Pizza">
+            <h3>Pizza</h3>
+            <p>BBQ Chicken Pizza</p>
+            <p class="price">$6.99</p>
+            <button>Order Now</button>
+        </div>
+
+        <div class="food-card" data-category="pizza">
+            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=500" alt="Vegetarian Pizza">
+            <h3>Pizza</h3>
+            <p>Vegetarian Pizza</p>
+            <p class="price">$5.49</p>
+            <button>Order Now</button>
+        </div>
+
+        <div class="food-card" data-category="pizza">
+            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=500" alt="Hawaiian Pizza">
+            <h3>Pizza</h3>
+            <p>Hawaiian Pizza</p>
+            <p class="price">$5.99</p>
+            <button>Order Now</button>
+        </div>
+
+        <div class="food-card" data-category="pizza">
+            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=500" alt="Buffalo Chicken Pizza">
+            <h3>Pizza</h3>
+            <p>Buffalo Chicken Pizza</p>
+            <p class="price">$5.99</p>
+            <button>Order Now</button>
+        </div>
+
+        <!-- FRIED CHICKEN -->
+
+        <div class="food-card" data-category="chicken">
+            <img src="https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?w=500" alt="Sweet-Spicy Fried Chicken">
+            <h3>Fried Chicken</h3>
+            <p>Sweet-Spicy</p>
+            <p class="price">$2.99</p>
+            <button>Order Now</button>
+        </div>
+
+        <div class="food-card" data-category="chicken">
+            <img src="https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?w=500" alt="Original Fried Chicken">
+            <h3>Fried Chicken</h3>
+            <p>Original</p>
+            <p class="price">$2.49</p>
+            <button>Order Now</button>
+        </div>
+
+        <div class="food-card" data-category="chicken">
+            <img src="https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?w=500" alt="Korean-Spicy Fried Chicken">
+            <h3>Fried Chicken</h3>
+            <p>Korean-Spicy</p>
+            <p class="price">$4.99</p>
+            <button>Order Now</button>
+        </div>
+
+        <div class="food-card" data-category="chicken">
+            <img src="https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?w=500" alt="Spicy Fried Chicken">
+            <h3>Fried Chicken</h3>
+            <p>Spicy</p>
+            <p class="price">$2.99</p>
+            <button>Order Now</button>
+        </div>
+
+        <div class="food-card" data-category="chicken">
+            <img src="https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?w=500" alt="Sweet-Spicy Fried Chicken">
+            <h3>Fried Chicken</h3>
+            <p>Sweet-Spicy</p>
+            <p class="price">$2.99</p>
+            <button>Order Now</button>
+        </div>
+
+        <div class="food-card" data-category="chicken">
+            <img src="https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?w=500" alt="Original Fried Chicken">
+            <h3>Fried Chicken</h3>
+            <p>Original</p>
+            <p class="price">$2.49</p>
+            <button>Order Now</button>
+        </div>
+
+        <div class="food-card" data-category="chicken">
+            <img src="https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?w=500" alt="Korean-Spicy Fried Chicken">
+            <h3>Fried Chicken</h3>
+            <p>Korean-Spicy</p>
+            <p class="price">$4.99</p>
+            <button>Order Now</button>
+        </div>
+
+        <div class="food-card" data-category="chicken">
+            <img src="https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?w=500" alt="Spicy Fried Chicken">
+            <h3>Fried Chicken</h3>
+            <p>Spicy</p>
+            <p class="price">$2.99</p>
+            <button>Order Now</button>
+        </div>
+
+        <div class="food-card" data-category="chicken">
+            <img src="https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?w=500" alt="Sweet-Spicy Fried Chicken">
+            <h3>Fried Chicken</h3>
+            <p>Sweet-Spicy</p>
+            <p class="price">$2.99</p>
+            <button>Order Now</button>
+        </div>
+
+        <div class="food-card" data-category="chicken">
+            <img src="https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?w=500" alt="Original Fried Chicken">
+            <h3>Fried Chicken</h3>
+            <p>Original</p>
+            <p class="price">$2.49</p>
+            <button>Order Now</button>
+        </div>
+
+        <div class="food-card" data-category="chicken">
+            <img src="https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?w=500" alt="Korean-Spicy Fried Chicken">
+            <h3>Fried Chicken</h3>
+            <p>Korean-Spicy</p>
+            <p class="price">$4.99</p>
+            <button>Order Now</button>
+        </div>
+
+        <div class="food-card" data-category="chicken">
+            <img src="https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?w=500" alt="Spicy Fried Chicken">
+            <h3>Fried Chicken</h3>
+            <p>Spicy</p>
+            <p class="price">$2.99</p>
+            <button>Order Now</button>
+        </div>
+
+        <!-- SPAGHETTI -->
+        <div class="food-card" data-category="spaghetti">
+            <img src="/Index/Icon Index/Produst/Spaghetti.jpg" alt="Original Spaghetti">
+            <h3>Spaghetti</h3>
+            <p>Tomato</p>
+            <p class="price">$5.49</p>
+            <button>Order Now</button>
+        </div>
+
+        <div class="food-card" data-category="spaghetti">
+            <img src="/Index/Icon Index/Produst/Spaghetti.jpg" alt="Original Spaghetti">
+            <h3>Spaghetti</h3>
+            <p>Cheese</p>
+            <p class="price">$4.99</p>
+            <button>Order Now</button>
+        </div>
+
+        <div class="food-card" data-category="spaghetti">
+            <img src="/Index/Icon Index/Produst/Spaghetti.jpg" alt="Original Spaghetti">
+            <h3>Spaghetti</h3>
+            <p>Beef</p>
+            <p class="price">$5.99</p>
+            <button>Order Now</button>
+        </div>
+
+        <div class="food-card" data-category="spaghetti">
+            <img src="/Index/Icon Index/Produst/Spaghetti.jpg" alt="Original Spaghetti">
+            <h3>Spaghetti</h3>
+            <p>Original</p>
+            <p class="price">$0.99</p>
+            <button>Order Now</button>
+        </div>
+
+        <div class="food-card" data-category="spaghetti">
+            <img src="/Index/Icon Index/Produst/Spaghetti.jpg" alt="Original Spaghetti">
+            <h3>Spaghetti</h3>
+            <p>Tomato</p>
+            <p class="price">$5.49</p>
+            <button>Order Now</button>
+        </div>
+
+        <div class="food-card" data-category="spaghetti">
+            <img src="/Index/Icon Index/Produst/Spaghetti.jpg" alt="Original Spaghetti">
+            <h3>Spaghetti</h3>
+            <p>Cheese</p>
+            <p class="price">$4.99</p>
+            <button>Order Now</button>
+        </div>
+
+        <div class="food-card" data-category="spaghetti">
+            <img src="/Index/Icon Index/Produst/Spaghetti.jpg" alt="Original Spaghetti">
+            <h3>Spaghetti</h3>
+            <p>Beef</p>
+            <p class="price">$5.99</p>
+            <button>Order Now</button>
+        </div>
+
+        <div class="food-card" data-category="spaghetti">
+            <img src="/Index/Icon Index/Produst/Spaghetti.jpg" alt="Original Spaghetti">
+            <h3>Spaghetti</h3>
+            <p>Original</p>
+            <p class="price">$0.99</p>
+            <button>Order Now</button>
+        </div>
+
+        <div class="food-card" data-category="spaghetti">
+            <img src="/Index/Icon Index/Produst/Spaghetti.jpg" alt="Original Spaghetti">
+            <h3>Spaghetti</h3>
+            <p>Tomato</p>
+            <p class="price">$5.49</p>
+            <button>Order Now</button>
+        </div>
+
+        <div class="food-card" data-category="spaghetti">
+            <img src="/Index/Icon Index/Produst/Spaghetti.jpg" alt="Original Spaghetti">
+            <h3>Spaghetti</h3>
+            <p>Cheese</p>
+            <p class="price">$4.99</p>
+            <button>Order Now</button>
+        </div>
+
+        <div class="food-card" data-category="spaghetti">
+            <img src="/Index/Icon Index/Produst/Spaghetti.jpg" alt="Original Spaghetti">
+            <h3>Spaghetti</h3>
+            <p>Beef</p>
+            <p class="price">$5.99</p>
+            <button>Order Now</button>
+        </div>
+
+        <div class="food-card" data-category="spaghetti">
+            <img src="/Index/Icon Index/Produst/Spaghetti.jpg" alt="Original Spaghetti">
+            <h3>Spaghetti</h3>
+            <p>Original</p>
+            <p class="price">$0.99</p>
+            <button>Order Now</button>
+        </div>
+
+        <!-- DRINKS -->
+        <div class="food-card" data-category="drink">
+            <img src="/Index/Icon Index/ProPS/Fanta PS.jpg" alt="Fanta">
+            <h3>Fanta</h3>
+            <p>Drink</p>
+            <p class="price">$0.99</p>
+            <button>Order Now</button>
+        </div>
+
+        <div class="food-card" data-category="drink">
+            <img src="/Index/Icon Index/ProPS/Srite PS.jpg" alt="Sprite">
+            <h3>Sprite</h3>
+            <p>Drink</p>
+            <p class="price">$2.99</p>
+            <button>Order Now</button>
+        </div>
+
+        <div class="food-card" data-category="drink">
+            <img src="/Index/Icon Index/ProPS/Coca PS.jpg" alt="Coca Cola">
+            <h3>Coca Cola</h3>
+            <p>Drink</p>
+            <p class="price">$0.99</p>
+            <button>Order Now</button>
+        </div>
+
+        <div class="food-card" data-category="drink">
+            <img src="/Index/Icon Index/ProPS/WD PS.jpg" alt="Cambodia Water">
+            <h3>Cambodia Water</h3>
+            <p>Drink</p>
+            <p class="price">$0.49</p>
+            <button>Order Now</button>
+        </div>
+
+        <div class="food-card" data-category="drink">
+            <img src="/Index/Icon Index/ProPS/Fanta PS.jpg" alt="Fanta">
+            <h3>Fanta</h3>
+            <p>Drink</p>
+            <p class="price">$0.99</p>
+            <button>Order Now</button>
+        </div>
+
+        <div class="food-card" data-category="drink">
+            <img src="/Index/Icon Index/ProPS/Srite PS.jpg" alt="Sprite">
+            <h3>Sprite</h3>
+            <p>Drink</p>
+            <p class="price">$2.99</p>
+            <button>Order Now</button>
+        </div>
+
+        <div class="food-card" data-category="drink">
+            <img src="/Index/Icon Index/ProPS/Coca PS.jpg" alt="Coca Cola">
+            <h3>Coca Cola</h3>
+            <p>Drink</p>
+            <p class="price">$0.99</p>
+            <button>Order Now</button>
+        </div>
+
+        <div class="food-card" data-category="drink">
+            <img src="/Index/Icon Index/ProPS/WD PS.jpg" alt="Cambodia Water">
+            <h3>Cambodia Water</h3>
+            <p>Drink</p>
+            <p class="price">$0.49</p>
+            <button>Order Now</button>
+        </div>
+
+        <div class="food-card" data-category="drink">
+            <img src="/Index/Icon Index/ProPS/Fanta PS.jpg" alt="Fanta">
+            <h3>Fanta</h3>
+            <p>Drink</p>
+            <p class="price">$0.99</p>
+            <button>Order Now</button>
+        </div>
+
+        <div class="food-card" data-category="drink">
+            <img src="/Index/Icon Index/ProPS/Srite PS.jpg" alt="Sprite">
+            <h3>Sprite</h3>
+            <p>Drink</p>
+            <p class="price">$2.99</p>
+            <button>Order Now</button>
+        </div>
+
+        <div class="food-card" data-category="drink">
+            <img src="/Index/Icon Index/ProPS/Coca PS.jpg" alt="Coca Cola">
+            <h3>Coca Cola</h3>
+            <p>Drink</p>
+            <p class="price">$0.99</p>
+            <button>Order Now</button>
+        </div>
+
+        <div class="food-card" data-category="drink">
+            <img src="/Index/Icon Index/ProPS/WD PS.jpg" alt="Cambodia Water">
+            <h3>Cambodia Water</h3>
+            <p>Drink</p>
+            <p class="price">$0.49</p>
+            <button>Order Now</button>
+        </div>
+
+    </div>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="footer">
+        <div class="footer-left">
+            <img src="/Icon/setec Logo.png" alt="SETEC Logo">
+        </div>
+
+        <div class="footer-right">
+            <h3>Thean-Burger</h3>
+            <a href="https://maps.app.goo.gl/sLrn3kgbEoG9rVGY9" target="_blank" rel="noopener">
+                No. 86A, Street 110, Russian Federation Boulevard,<br>
+                Sangkat Teuk Laak I, Khan Toul Kork,<br>
+                Phnom Penh, Cambodia
+            </a>
+            <p>
+                <a href="tel:+85511381332">📞 +855 11 381 332</a>
+            </p>
+        </div>
+    </footer>
+
+    <!-- ================= JAVASCRIPT ================= -->
+    <script>
+        // Category Filter
+        const categoryBtns = document.querySelectorAll('.category-btn');
+        const foodCards = document.querySelectorAll('.food-card');
+
+        categoryBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                // Active button
+                categoryBtns.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+
+                const category = btn.dataset.category;
+
+                foodCards.forEach(card => {
+                    if (category === 'all' || card.dataset.category === category) {
+                        card.style.display = 'block';
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+            });
+        });
+
+        // Search Filter
+        const searchInput = document.getElementById('searchInput');
+        const searchBtn = document.getElementById('searchBtn');
+
+        function filterSearch() {
+            const searchTerm = searchInput.value.toLowerCase().trim();
+
+            foodCards.forEach(card => {
+                const title = card.querySelector('h3').textContent.toLowerCase();
+                const desc = card.querySelector('p').textContent.toLowerCase();
+
+                if (title.includes(searchTerm) || desc.includes(searchTerm)) {
+                    card.style.display = 'block';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+
+            // Reset category buttons when searching
+            categoryBtns.forEach(b => b.classList.remove('active'));
+            document.querySelector('[data-category="all"]').classList.add('active');
+        }
+
+        searchBtn.addEventListener('click', filterSearch);
+        searchInput.addEventListener('keyup', (e) => {
+            if (e.key === 'Enter') filterSearch();
+        });
+    </script>
+</body>
+</html>
